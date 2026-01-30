@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test de Preguntas - Sistema de Evaluación</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Pantalla de Inicio -->
+        <div id="pantalla-inicio" class="pantalla activa">
+            <div class="contenido-inicio">
+                <h1>¡Bienvenido al Test de Preguntas!</h1>
+                <p>Demuestra tu dominio con nuestro sistema interactivo de evaluación</p>
+                <button id="btn-iniciar" class="btn btn-primary">Iniciar Test</button>
+            </div>
+        </div>
+
+        <!-- Pantalla del Test -->
+        <div id="pantalla-test" class="pantalla">
+            <!-- Barra de progreso -->
+            <div class="barra-progreso-container">
+                <div class="contador-pregunta">
+                    <span id="numero-pregunta">1</span> de <span id="total-preguntas">10</span>
+                </div>
+                <div class="barra-progreso">
+                    <div id="barra-relleno" class="barra-relleno" style="width: 0%"></div>
+                </div>
+            </div>
+
+            <!-- Pregunta -->
+            <div class="contenido-test">
+                <h2 id="pregunta-titulo">Pregunta</h2>
+                
+                <!-- Opciones de respuesta -->
+                <div id="opciones-container" class="opciones-container">
+                    <button class="opcion" data-index="0"></button>
+                    <button class="opcion" data-index="1"></button>
+                    <button class="opcion" data-index="2"></button>
+                    <button class="opcion" data-index="3"></button>
+                </div>
+
+                <!-- Feedback -->
+                <div id="feedback" class="feedback oculto">
+                    <p id="mensaje-feedback"></p>
+                </div>
+
+                <!-- Botón siguiente -->
+                <button id="btn-siguiente" class="btn btn-primary oculto">Siguiente Pregunta</button>
+            </div>
+        </div>
+
+        <!-- Pantalla de Resultados -->
+        <div id="pantalla-resultados" class="pantalla">
+            <div class="contenido-resultados">
+                <h1>¡Test Completado!</h1>
+                
+                <div class="resultado-principal">
+                    <div class="puntuacion-circulo">
+                        <div class="puntuacion-contenido">
+                            <span id="puntuacion-final" class="numero-grande">0</span>
+                            <span class="slash">/</span>
+                            <span class="numero-pequeno">10</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="estadisticas">
+                    <div class="stat">
+                        <h3>Respuestas Correctas</h3>
+                        <p id="correctas-final">0</p>
+                    </div>
+                    <div class="stat">
+                        <h3>Respuestas Incorrectas</h3>
+                        <p id="incorrectas-final">0</p>
+                    </div>
+                    <div class="stat">
+                        <h3>Porcentaje de Acierto</h3>
+                        <p id="porcentaje-final">0%</p>
+                    </div>
+                </div>
+
+                <div id="mensaje-personalizado" class="mensaje-personalizado">
+                    <p id="texto-mensaje"></p>
+                </div>
+
+                <button id="btn-reiniciar" class="btn btn-primary">Reiniciar Test</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
